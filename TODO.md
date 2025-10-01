@@ -1,1 +1,2 @@
-- [x] Correct the LinkedIn icon class in index.html from "fab fa-linkdin" to "fab fa-linkedin"
+- [x] Change --color-secondary from #27AE60 (green) to #007BFF (blue) in styles.css
+- [x] Change --color-secondary in .light-mode from #F56692 (pink) to #FFD700 (yellow) in styles.css
