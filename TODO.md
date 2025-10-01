@@ -1,1 +1,8 @@
-- [x] Correct the LinkedIn icon class in index.html from "fab fa-linkdin" to "fab fa-linkedin"
+- [x] Remove Bootstrap classes from header section (row, col-md-6)
+- [x] Remove Bootstrap classes from about section (row, col-md-6)
+- [x] Remove Bootstrap classes from portfolio section (row, col-lg-4, col-md-6)
+- [x] Remove Bootstrap classes from blogs section (row, col-lg-4, col-md-6)
+- [x] Remove Bootstrap classes from contact section (row, col-md-6, form-control)
+- [x] Remove btn and btn-primary from buttons (keep main-btn)
+- [ ] Compile SCSS to CSS
+- [ ] Test the layout and responsiveness
