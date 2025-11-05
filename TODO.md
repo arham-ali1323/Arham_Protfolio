@@ -1,0 +1,1 @@
+- [x] Correct the LinkedIn icon class in index.html from "fab fa-linkdin" to "fab fa-linkedin"

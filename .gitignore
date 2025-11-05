@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -22,3 +23,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+=======
+# PHPStorm
+.idea
+>>>>>>> 56cbd0466865f17e1415d12f905d743a14145a04
