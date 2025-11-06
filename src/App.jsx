@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react'
 import './App.css'
+import logo from '../img/hero.jpg'
 
 const App = () => {
   useEffect(() => {
@@ -45,12 +46,12 @@ const App = () => {
           <div className="left-header">
             <div className="h-shape"></div>
             <div className="image">
-              <img src="https://picsum.photos/id/1/800/600" alt="" />
+              <img src={logo} alt="" />
             </div>
           </div>
           <div className="right-header">
             <h1 className="name">
-              Hi, I'm <span>Arham Ansaree.</span>
+              Hi, I'm <span>Arham Ali.</span>
               A Web Developer.
             </h1>
             <p>

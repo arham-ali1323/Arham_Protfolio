@@ -1,8 +1,5 @@
-- [x] Remove Bootstrap classes from header section (row, col-md-6)
-- [x] Remove Bootstrap classes from about section (row, col-md-6)
-- [x] Remove Bootstrap classes from portfolio section (row, col-lg-4, col-md-6)
-- [x] Remove Bootstrap classes from blogs section (row, col-lg-4, col-md-6)
-- [x] Remove Bootstrap classes from contact section (row, col-md-6, form-control)
-- [x] Remove btn and btn-primary from buttons (keep main-btn)
-- [ ] Compile SCSS to CSS
-- [ ] Test the layout and responsiveness
+# Deployment to Vercel TODO
+
+- [x] Update vercel.json with correct buildCommand and outputDirectory
+- [x] Deploy the project using npx vercel --prod
+- [x] Verify deployment success
