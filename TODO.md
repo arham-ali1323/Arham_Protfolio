@@ -1,5 +1,3 @@
-# Deployment to Vercel TODO
+# TODO List for Fixing LinkedIn Icon Typo in Portfolio.jsx
 
-- [x] Update vercel.json with correct buildCommand and outputDirectory
-- [x] Deploy the project using npx vercel --prod
-- [x] Verify deployment success
+- [x] Correct the typo in src/components/Portfolio.jsx: Change "fa-linkdin" to "fa-linkedin" in all portfolio items' LinkedIn icons.
